@@ -1,0 +1,7 @@
+{
+  "name": "SPM Corporate Services",
+  "description": "A professional water supply management platform for reporting issues, monitoring water flow, and managing maintenance schedules.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
